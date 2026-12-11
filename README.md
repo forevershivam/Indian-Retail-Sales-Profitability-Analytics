@@ -4,9 +4,16 @@
 
 **Project status:** Excel data preparation and SQL analysis complete. Power BI development in progress.
 
+## Start here
+
+- [Excel preparation and validation](Excel/Data_Preparation.md) explains how the data was cleaned and checked.
+- [SQL files](SQL/) contains the six queries. Open an individual file and select **Raw** to download it.
+- [Evidence gallery](Screenshots/README.md) shows the Excel tables, executed MySQL results, and Power BI model. It does not show a finished Power BI dashboard.
+- The Excel workbook, row-level source data, and Power BI report are not downloadable from this repository.
+
 ## Project Overview
 
-I started this project with a synthetic Indian retail dataset of **139,090 transaction records across 33 columns**, covering January 2023 to December 2025. The goal was to turn raw transactions into reliable business information and investigate sales performance, profitability, customers, discounts, employees, and sales channels.
+I started this project with an Indian retail practice dataset treated as synthetic: **139,090 transaction records across 33 columns**, covering January 2023 to December 2025. The goal was to turn raw transactions into reliable business information and investigate sales performance, profitability, customers, discounts, employees, and sales channels.
 
 I prepared the data and built a fact-and-dimension model in Excel, imported the prepared tables into MySQL, validated the financial figures, and answered six business questions. The next stage is Power BI reporting.
 
@@ -22,7 +29,7 @@ I prepared the data and built a fact-and-dimension model in Excel, imported the 
 | Products | The top 10 products (under 4% of the 268-product catalogue) generate about 19% of estimated profit. |
 | Customers | The top 20 customers are all Corporate repeat buyers, but together they contribute only about 1.2% of delivered revenue. |
 
-These are descriptive findings from a synthetic dataset. They do not prove cause and effect.
+These are descriptive findings from a practice dataset. They do not prove cause and effect.
 
 ## 1. Data Preparation in Excel
 
@@ -121,7 +128,7 @@ Note: discounts in this dataset come in steps of 5%, so the SQL labels "6-10%" a
 
 ### BQ 05: Employee Performance
 
-**Finding:** 17 of 24 employees are above the company average delivered revenue (₹6.47 crore). The top employee sells about 2.5 times as much as the lowest, mainly through order volume. Rankings differ by measure: Rohit Majhi ranks 5th by revenue but 1st by estimated profit.
+**Finding:** 17 of 24 employees are above the company average delivered revenue (₹6.47 crore). The top employee sells about 2.5 times as much as the lowest, mainly through order volume. Rankings differ by measure: the employee ranked fifth by revenue ranks first by estimated profit.
 
 ### BQ 06: Sales Channel Performance
 
@@ -187,6 +194,8 @@ Dashboard screenshots and the final report will be added once they are completed
 
 ## 8. Dataset and Reproducibility
 
-This project uses a **synthetic practice dataset created for portfolio learning**. All names, locations, and transactions are fictional. The repository shares the documented preparation workflow, data dictionary, six SQL files, and screenshots of the results. The complete row-level dataset is not included, because the original generated dataset's public redistribution rights have not been independently established. To run the SQL files, load the corresponding prepared fact and dimension tables into MySQL 8 or later.
+This project treats the data as **synthetic practice data**. The original provenance and redistribution rights have not been independently verified, so the workbook and complete row-level files are not included. To run the SQL files, load compatible fact and dimension tables into MySQL 8 or later using the [data dictionary](Dataset/Data_Dictionary.md).
+
+The [Excel preparation notes](Excel/Data_Preparation.md) describe the saved-workbook checks. Live refresh and compatibility across Excel versions are not verified here; the repository does not include a workbook for readers to test.
 
 **[View all project screenshots](Screenshots/README.md)** | **Author:** [forevershivam](https://github.com/forevershivam)
