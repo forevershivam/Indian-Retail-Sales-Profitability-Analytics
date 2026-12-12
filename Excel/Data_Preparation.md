@@ -8,7 +8,7 @@
 
 ## 1. Objective and data flow
 
-Prepare a reliable, order-level retail dataset for SQL analysis and Power BI reporting while separating transaction measures from reusable descriptive attributes.
+Prepare a reliable, order-level retail dataset for MySQL business analysis while separating transaction measures from reusable descriptive attributes.
 
 ```text
 Original CSV: 139,090 records × 33 columns
@@ -25,7 +25,7 @@ Fact_Sales (138,000 × 18)  +  Dim_Customer (39,884 × 8)
                             +  Dim_Date (1,111 × 6)
     |
     v
-Five exported tables → MySQL analysis → Power BI model/reporting
+Five exported tables → MySQL analysis → documented business findings
 ```
 
 **Grain:** One row in `Fact_Sales` represents one unique `Order_ID`, not an aggregated product/category total.
@@ -188,4 +188,4 @@ The source stores **positive `Net_Sales` for Returned and Cancelled records**, d
 The complete ~60 MB workbook and detailed customer-level CSV files are **not included in this public repository** at this stage. They contain customer names and location attributes and should not be published without a deliberate data-sharing and provenance review. This documentation and the SQL scripts communicate the verified work without exposing row-level personal information.
 
 
-*Audit basis: user-provided original CSV, finalized Excel workbook and five exported dimensional/fact CSVs; verified October 2026. SQL business-question results and Power BI dashboard development are documented separately.*
+*Audit basis: user-provided original CSV, finalized Excel workbook and five exported dimensional/fact CSVs; verified October 2026. SQL business-question results and final project findings are documented in the main README.*

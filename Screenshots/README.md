@@ -1,6 +1,6 @@
 # Project Evidence Gallery
 
-These screenshots document the Excel preparation, analytical model, and executed MySQL results used in this portfolio project. The screenshots reflect the current completed stages. The final Power BI dashboard is still in development.
+These screenshots document the Excel preparation, analytical model, and executed MySQL results used in this portfolio project. The screenshots document the completed Excel and MySQL project. The exploratory Power BI model is included as supporting evidence, not as a finished dashboard.
 
 Some original images displayed customer or employee names. Those names have been covered before publishing to this public repository. The recorded calculations, row counts, and other analysis values have not been altered.
 
@@ -19,7 +19,7 @@ Some original images displayed customer or employee names. Those names have been
 
 ![Power BI data model](Model/PowerBI_Star_Schema.png)
 
-The model view shows the existing relationships between the order fact table and four dimensions. Final Power BI relationship settings will be reviewed during dashboard development.
+The model view shows the existing relationships between the order fact table and four dimensions. Final Power BI relationship settings were not validated; dashboard development is outside the completed project's scope.
 
 ## MySQL analysis results
 

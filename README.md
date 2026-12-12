@@ -1,21 +1,21 @@
 # Indian Retail Sales & Profitability Analytics
 
-**Microsoft Excel | MySQL | Power BI | DAX**
+**Microsoft Excel | MySQL | Data Modeling**
 
-**Project status:** Excel data preparation and SQL analysis complete. Power BI development in progress.
+**Project status: Completed** — Excel data preparation, data validation, and MySQL business analysis are finalized. Power BI dashboard development is outside the final project scope; no further development is planned.
 
 ## Start here
 
 - [Excel preparation and validation](Excel/Data_Preparation.md) explains how the data was cleaned and checked.
 - [SQL files](SQL/) contains the six queries. Open an individual file and select **Raw** to download it.
-- [Evidence gallery](Screenshots/README.md) shows the Excel tables, executed MySQL results, and Power BI model. It does not show a finished Power BI dashboard.
+- [Evidence gallery](Screenshots/README.md) shows the Excel tables, executed MySQL results, and an exploratory Power BI model.
 - The Excel workbook, row-level source data, and Power BI report are not downloadable from this repository.
 
 ## Project Overview
 
 I started this project with an Indian retail practice dataset treated as synthetic: **139,090 transaction records across 33 columns**, covering January 2023 to December 2025. The goal was to turn raw transactions into reliable business information and investigate sales performance, profitability, customers, discounts, employees, and sales channels.
 
-I prepared the data and built a fact-and-dimension model in Excel, imported the prepared tables into MySQL, validated the financial figures, and answered six business questions. The next stage is Power BI reporting.
+I prepared the data and built a fact-and-dimension model in Excel, imported the prepared tables into MySQL, validated the financial figures, and answered six business questions. The documented SQL results and business findings are the final analytical deliverables.
 
 ## Key Insights
 
@@ -55,7 +55,7 @@ The model has one order-level fact table and four dimension tables.
 
 [![Power BI model showing the fact table and dimensions](Screenshots/Model/PowerBI_Star_Schema.png)](Screenshots/Model/PowerBI_Star_Schema.png)
 
-Relationships and reporting measures will be reviewed during Power BI development.
+The screenshot records an exploratory Power BI model. Final Power BI relationship settings and DAX reporting measures were not validated and are not part of the completed deliverables.
 
 **Documentation:** [Data Dictionary](Dataset/Data_Dictionary.md)
 
@@ -181,16 +181,17 @@ To understand why, I compared margins **before** discounts:
 
 These are suggestions for further analysis, not claims of verified commercial impact.
 
-## 7. Next Stage: Power BI
+## 7. Project Completion
 
-| Completed | In progress |
-|-----------|-------------|
-| Excel cleaning and fact/dimension preparation | Power BI model verification |
-| Data validation and reconciliation | DAX measures and interactive dashboards |
-| Six MySQL business analyses and loss-making order analysis | Dashboard screenshots and final report |
-| Excel documentation and data dictionary | Final business recommendations |
+| Deliverable | Status |
+|-------------|--------|
+| Excel cleaning and fact/dimension preparation | Completed |
+| Data validation and financial reconciliation | Completed |
+| Six MySQL business analyses and loss-making order analysis | Completed |
+| Excel documentation and data dictionary | Completed |
+| SQL result screenshots, business findings and recommendations | Completed |
 
-Dashboard screenshots and the final report will be added once they are completed and reviewed.
+The project concludes with the documented Excel and MySQL analysis. An exploratory Power BI model screenshot is retained as supporting evidence; interactive dashboards and DAX reporting are outside the final scope. No further development is planned.
 
 ## 8. Dataset and Reproducibility
 
